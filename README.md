@@ -10,7 +10,7 @@ pnpm install
 ```
 
 ## Run in development mode
-Before running, the backend version of the project must be running.
+Before running, the [backend](https://github.com/AminNateghi/radarly-backend) version of the project must be running.
 
 ```bash 
 pnpm dev
