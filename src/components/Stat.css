@@ -1,0 +1,115 @@
+.stat {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 1.5rem;
+  background-color: var(--bar-bg);
+  font-size: 12px;
+
+  @media (max-width: 724px) {
+    padding-left: 10px;
+    padding-right: 10px;
+    flex-direction: column;
+    height: 3rem;
+    align-items: start;
+  }
+
+  &:hover {
+    background-color: var(--bg);
+  }
+
+  .title-container {
+    width: 10rem;
+    padding: var(--padding-l);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+
+    @media (max-width: 724px) {
+      padding: 0;
+    }
+
+    .title {
+      text-align: left;
+
+      a {
+        margin-left: 3px;
+        text-decoration: none;
+        color: var(--text);
+      }
+    }
+
+    .latest-status {
+      width: 8px;
+      height: 8px;
+      border-radius: 20px;
+      &.offline {
+        background-color: red;
+      }
+      &.online {
+        background-color: #28a745;
+      }
+    }
+  }
+
+  .status {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+
+    @media (max-width: 724px) {
+      width: 100%;
+      flex: 1;
+    }
+  }
+}
+
+.site-status {
+  display: flex;
+  flex: 1;
+  gap: 1px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: var(--padding-r);
+  width: 100%;
+
+  .box {
+    flex: 1;
+    height: 15px;
+    border: transparent;
+
+    &:first-child {
+      border-radius: 4px 0 0 4px;
+      @media (max-width: 724px) {
+        border-radius: 0;
+      }
+    }
+    &:last-child {
+      border-radius: 0 4px 4px 0;
+      @media (max-width: 724px) {
+        border-radius: 0;
+      }
+    }
+  }
+
+  .status-very-good {
+    background-color: var(--color-green-100);
+  }
+  .status-good {
+    background-color: var(--color-green-200);
+  }
+  .status-normal {
+    background-color: var(--color-orange-100);
+  }
+  .status-slow {
+    background-color: var(--color-orange-200);
+  }
+  .status-very-slow {
+    background-color: var(--color-orange-300);
+  }
+  .status-offline {
+    background-color: var(--color-gray-100);
+  }
+}

@@ -1,0 +1,37 @@
+#header {
+    border-bottom: 1px solid var(--border);
+    height: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--padding-x);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: var(--bg);
+
+    .title {
+        font-weight: 700;
+    }
+
+    .actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 1rem;
+    }
+}
+
+.btn-action {
+    color: var(--text-h);
+    font-size: 12px;
+    border-radius: 6px;
+    background: var(--social-bg);
+    padding: 3px 10px;
+    align-items: center;
+    text-decoration: none;
+    width: max-content;
+    cursor: pointer;
+    justify-content: center;
+    display: flex;
+}

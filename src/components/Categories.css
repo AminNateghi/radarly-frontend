@@ -1,0 +1,23 @@
+.category {
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+
+.btn-category {
+  color: var(--text-h);
+  font-size: 12px;
+  border-radius: 6px;
+  background: var(--social-bg);
+  padding: 0px 10px;
+  align-items: center;
+  text-decoration: none;
+  transition: box-shadow 0.3s;
+  width: max-content;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: var(--shadow);
+  }
+}
