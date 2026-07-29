@@ -9,9 +9,15 @@ I was forced to create a project to check the internet status and access to inte
 pnpm install
 ```
 
-## Run
+## Run in development mode
 Before running, the backend version of the project must be running.
 
 ```bash 
 pnpm dev
 ```
+
+## Build the project
+
+```bash
+pnpm build
+``` 
